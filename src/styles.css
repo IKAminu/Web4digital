@@ -919,3 +919,13 @@ footer{position:relative;z-index:1}
 .legal-document-end a{font-size:11px;color:#dce7f4;text-decoration:none}
 .legal-document-end a:hover{color:#fff}
 @media(max-width:650px){.legal-document-top{align-items:flex-start;flex-direction:column;gap:20px}.legal-document-meta{grid-template-columns:auto auto;gap:7px 13px}.legal-section{padding:21px 0 17px}.legal-section h3{font-size:16px}.legal-section p,.legal-section li{font-size:12px;line-height:1.85}.legal-document-end{align-items:flex-start;flex-direction:column}}
+
+
+/* Brand mark sizing: preserve the complete logo outline and stack the transition note below it. */
+.wordmark{align-items:center;overflow:visible}
+.wordmark-brand-stack{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;flex:none;overflow:visible}
+.wordmark-brand-stack small{display:block;font:6px 'DM Mono',monospace;letter-spacing:.13em;line-height:1;color:rgba(255,255,255,.58);white-space:nowrap;margin:0}
+.brand-logo-image{width:43px!important;height:43px!important;max-width:43px;max-height:43px!important;object-fit:contain!important;object-position:center!important;overflow:visible;display:none;filter:brightness(0) invert(1)}
+.wordmark.has-logo .brand-logo-image{display:block}
+.wordmark.has-logo .wordmark-brand-stack{gap:2px}
+@media(max-width:760px){.wordmark-brand-stack .brand-logo-image{width:40px!important;height:40px!important;max-width:40px;max-height:40px!important}.wordmark-brand-stack small{font-size:5px}}
