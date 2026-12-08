@@ -923,13 +923,12 @@ footer{position:relative;z-index:1}
 
 /* Brand mark sizing: preserve the complete logo outline and stack the transition note below it. */
 .wordmark{align-items:center;overflow:visible}
-.site-header{height:86px}
 .wordmark-brand-stack{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;flex:none;overflow:visible}
-.wordmark-brand-stack small{display:block;font:7px 'DM Mono',monospace;letter-spacing:.1em;line-height:1;color:rgba(255,255,255,.66);white-space:nowrap;margin:-8px 0 0}
+.wordmark-brand-stack small{display:block;font:7px 'DM Mono',monospace;letter-spacing:.1em;line-height:1;color:rgba(255,255,255,.66);white-space:nowrap;margin:-18px 0 0}
 .brand-logo-image{width:164px!important;height:74px!important;max-width:164px;max-height:74px!important;object-fit:contain!important;object-position:center!important;overflow:visible;display:none;filter:brightness(0) invert(1)}
 .wordmark.has-logo .brand-logo-image{display:block}
 .wordmark.has-logo .wordmark-brand-stack{gap:0}
-@media(max-width:760px){.site-header{height:72px}.wordmark-brand-stack .brand-logo-image{width:142px!important;height:60px!important;max-width:142px;max-height:60px!important}.wordmark-brand-stack small{font-size:6px;margin:-7px 0 0}}
+@media(max-width:760px){.wordmark-brand-stack .brand-logo-image{width:142px!important;height:60px!important;max-width:142px;max-height:60px!important}.wordmark-brand-stack small{font-size:6px;margin:-16px 0 0}}
 
 /* Keep legal page titles clear of the fixed floating navbar. */
 .legal-page{padding-top:clamp(110px,12vw,140px)}
