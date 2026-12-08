@@ -929,3 +929,7 @@ footer{position:relative;z-index:1}
 .wordmark.has-logo .brand-logo-image{display:block}
 .wordmark.has-logo .wordmark-brand-stack{gap:2px}
 @media(max-width:760px){.wordmark-brand-stack .brand-logo-image{width:40px!important;height:40px!important;max-width:40px;max-height:40px!important}.wordmark-brand-stack small{font-size:5px}}
+
+/* Keep legal page titles clear of the fixed floating navbar. */
+.legal-page{padding-top:clamp(110px,12vw,140px)}
+@media(max-width:760px){.legal-page{padding-top:105px}}
