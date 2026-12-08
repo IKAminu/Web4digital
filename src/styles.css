@@ -925,10 +925,10 @@ footer{position:relative;z-index:1}
 .wordmark{align-items:center;overflow:visible}
 .wordmark-brand-stack{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;flex:none;overflow:visible}
 .wordmark-brand-stack small{display:block;font:6px 'DM Mono',monospace;letter-spacing:.13em;line-height:1;color:rgba(255,255,255,.58);white-space:nowrap;margin:0}
-.brand-logo-image{width:43px!important;height:43px!important;max-width:43px;max-height:43px!important;object-fit:contain!important;object-position:center!important;overflow:visible;display:none;filter:brightness(0) invert(1)}
+.brand-logo-image{width:150px!important;height:62px!important;max-width:150px;max-height:62px!important;object-fit:contain!important;object-position:center!important;overflow:visible;display:none;filter:brightness(0) invert(1)}
 .wordmark.has-logo .brand-logo-image{display:block}
 .wordmark.has-logo .wordmark-brand-stack{gap:2px}
-@media(max-width:760px){.wordmark-brand-stack .brand-logo-image{width:40px!important;height:40px!important;max-width:40px;max-height:40px!important}.wordmark-brand-stack small{font-size:5px}}
+@media(max-width:760px){.wordmark-brand-stack .brand-logo-image{width:132px!important;height:56px!important;max-width:132px;max-height:56px!important}.wordmark-brand-stack small{font-size:5px}}
 
 /* Keep legal page titles clear of the fixed floating navbar. */
 .legal-page{padding-top:clamp(110px,12vw,140px)}
